@@ -1,1 +1,1 @@
-in this project i am learning backend for the first time!
+Used NodeJS and ExpressJS to implement basic Authentication and Verification using CRUD APIs.
